@@ -1,6 +1,6 @@
 
-# ## Ramesh Kumar r.khatri91@gmail.com
-# ## Weather App using openweathermap.org API
+# Ramesh Kumar r.khatri91@gmail.com
+# Weather App using openweathermap.org API
 ## ChilindoApp Developer Technical Challenge
 
 ## Introduction
